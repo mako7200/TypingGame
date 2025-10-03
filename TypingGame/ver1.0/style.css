@@ -1,0 +1,106 @@
+
+/* 全体のスタイル */
+body {
+    height: 100vh;
+    width: auto;
+    background-color: black;
+    font-family: 'Noto Sans JP', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px 0;
+    color: #5d5d5d;
+    user-select: none;
+}
+
+/* ゲーム画面のコンテナ */
+.container {
+    background-color: rgba(0,0,0,0.5);
+    width: 800px;
+    max-width: 90%;
+    padding: 30px 40px;
+    border-radius: 25px;
+    box-shadow: 0 0 10px white;
+    border: 10px solid black; 
+    transition: border-color 0.1s ease;
+}
+
+/*ミスタイプ時のスタイル*/
+.container.mistype {
+    border-color: #ff8888;
+}
+
+/* タイトル */
+h1 {
+    font-family: serif;
+    color: rgba(255,255,255,0.8);
+    font-size: 2.2em;
+    text-align: center;
+    margin-bottom: 10px;
+    text-shadow: 4px 4px 10px black;
+}
+
+/* スコア表示 */
+.score-display {
+    text-align: left;
+    font-size: 1.0em;
+    color: #888;
+}
+/* スコアゲージ表示 */
+.gauge-display {
+    font-size: 24px;
+    text-align: left;
+    text-shadow: 0 0 10px yellow;
+}
+
+/* 文章表示エリアのコンテナ */
+.sentence-container {
+    margin-top: 25px;
+    background-color: rgba(255,255,255,0.8);
+    padding: 20px;
+    border-radius: 15px;
+    min-height: 200px;
+}
+
+/* 日本語文章のスタイル */
+.japanese-display {
+    font-size: 20px;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* ふりがなのスタイル */
+.kana-display {
+    font-size: 0.9em;
+    color: #aaa;
+    margin-top: 10px;
+    letter-spacing: 1px;
+    line-height: 1.5;
+    font-weight: bold;
+}
+
+/* タイプ済みの文字 */
+.kana-display .typed,
+.roma-display .typed {
+    color: black;
+    font-weight: bold;
+}
+
+/* ひらがなの未入力部分は、.kana-display の 기본 color(#aaa) が適用されます */
+
+
+/* 案内メッセージ */
+.info {
+    text-align: center;
+    color: #ccc;
+    font-size: 1.2em;
+    margin-top: 20px;
+}
+.info-esc {
+    text-align: center;
+    margin-top: 10px;
+    color: #ddd;
+    font-size: 0.9em;
+}

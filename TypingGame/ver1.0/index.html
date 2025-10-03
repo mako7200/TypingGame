@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>タイピングゲーム【中古車知識編】</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&family=Noto+Sans+JP&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <p class="score-display">SCORE: <span id="scoreDisplay">0</span></p>
+        <div id="gaugeDisplay" class='gauge-display'></div>
+        <h1>タイピングゲーム【中古車業界編】</h1>
+
+        <div class="sentence-container">
+            <div id="japanese-display" class="japanese-display"></div>
+            <div id="kana-display" class="kana-display"></div>
+        </div>
+
+        <p id="start-message" class="info"></p> <!--キーを押して、スタート-->
+        <p class="info-esc">ESCキー：最初から始める</p><!--ESCキーで最初から-->
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

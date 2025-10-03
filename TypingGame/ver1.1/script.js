@@ -333,8 +333,10 @@ document.addEventListener('keydown', (e) => {
 		
 		setTimeout(() => {
 			container.classList.remove('mistype');
+		}, 200); // 〇〇秒後に元に戻す
+		setTimeout(() => {
 			catImage.src = CAT_DEFAULT_IMAGE; // デフォルト猫に戻す
-		}, 200); // 0.2秒後に元に戻す
+		}, 3000); // 〇〇秒後に元に戻す
 	}
 
 	if (unitIndex === kanaUnits.length) {

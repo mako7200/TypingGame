@@ -389,13 +389,13 @@ particlesJS("particles-js", {
       }
     },
     "color": {
-      "value": "#F6FF00"//中心の色を指定
+      "value": "#000000"//中心の色  //黄色#FFFF00
     },
     "shape": {
       "type": "circle",//形状は画像を指定
       "stroke": {
         "width": 3,
-        "color": "#F6FF00"//外側の色を指定
+        "color": "#00FFFF"//外側の色  //水色#00FFFF
       },
       "image": {
         "src": "/img/黄.png",//画像を指定

@@ -1,0 +1,162 @@
+/* 全ての要素でpaddingとborderを幅の内側に含める */
+* {
+  box-sizing: border-box;
+}
+
+/* 画面全体の基準を設定 */
+html {
+    height: 100%;
+}
+
+/*【背景の動き】雪が降るアニメーション*/
+#particles-js{ 
+    position:fixed;/*描画固定*/
+    z-index:-1;/*描画を一番下に*/
+    width: auto;
+    height: 100%;
+    /* background-color: rgb(16, 35, 51); */
+    background-color: rgb(0, 0, 0);
+}
+
+/* 全体のスタイル */
+body {
+    background-color: black;
+    font-family: 'Noto Sans JP', sans-serif;
+    color: #5d5d5d;
+    user-select: none;
+
+    /* Flexboxを使ってコンテナを上下左右中央に配置 */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100%;
+    margin: 0;
+}
+
+/* ゲーム画面のコンテナ */
+.container {
+    background-color: rgba(0,0,0,0.5);
+    width: 800px; /* PCでの基本幅を指定 */
+    max-width: 90%; /* 画面が狭いときははみ出さないようにする */
+    padding: 30px 40px;
+    border-radius: 25px;
+    box-shadow: 0 0 10px white;
+    border: 10px solid black;
+    transition: border-color 0.1s ease;
+    height: 85vh;
+    max-height: 90%;
+}
+
+/*ミスタイプ時のスタイル*/
+.container.mistype {
+    border-color: #ff8888;
+}
+
+/* タイトル */
+h1 {
+    font-family: serif;
+    color: rgba(255,255,255,0.8);
+    font-size: 24px;
+    text-align: center;
+    text-shadow: 4px 4px 10px black;
+}
+
+.display-box{
+	display:flex;
+	flex-direction: row;
+	justify-content: space-evenly; /* 要素の間と両端を全部均等に */
+}
+
+/* スコア表示 */
+.score-display, .typed-count-display {
+    text-align: left;
+    font-size: 1.0em;
+    color: #888;
+}
+/* スコアゲージ表示 */
+.gauge-display {
+    font-size: 24px;
+    text-align: left;
+    text-shadow: 0 0 10px yellow;
+}
+
+/* 文章表示エリアのコンテナ */
+.sentence-container {
+    margin-top: 25px;
+    background-color: rgba(255,255,255,0.8);
+    padding: 20px;
+    border-radius: 15px;
+    min-height: 200px;
+}
+
+/* 日本語文章のスタイル */
+.japanese-display {
+    font-size: 20px;
+    line-height: 1.2;
+    color: #333;
+}
+
+/* ふりがなのスタイル */
+.kana-display {
+    font-size: 0.9em;
+    color: #aaa;
+    margin-top: 10px;
+    letter-spacing: 1px;
+    line-height: 1.2;
+    font-weight: bold;
+}
+
+/* タイプ済みの文字 */
+.kana-display .typed,
+.roma-display .typed {
+    color: black;
+    font-weight: bold;
+}
+
+.box-area{
+	display: flex;
+	flex-direction: column;
+}
+
+/* 案内メッセージ */
+.info {
+    text-align: center;
+    color: #ccc;
+    font-size: 1.2em;
+    margin-top: 20px;
+}
+.info-esc {
+    text-align: center;
+    margin-top: 10px;
+    color: #ddd;
+    font-size: 0.9em;
+}
+
+/*猫の画像エリア*/
+.cat-image-area {
+    display: flex;
+    justify-content: flex-end; /* 通常は右寄せ */
+    width: auto;
+}
+
+/*猫の画像*/
+.cat-fixed {
+    width: 100px;
+    height: auto;
+}
+
+/* --- 画面が小さい時の指定 --- */
+@media screen and (max-height: 800px) { /* 縦幅600px以下なら */
+    .cat-image-area {
+        display: block; /* flex解除（必須ではないけど念のため） */
+    }
+    .cat-fixed {
+        position: fixed;
+        right: 10%;   /* 画面右からの距離 */
+        bottom: 80px;  /* 画面下からの距離 */
+        z-index: 999;  /* 他要素より前に出す */
+    }
+}
+
+

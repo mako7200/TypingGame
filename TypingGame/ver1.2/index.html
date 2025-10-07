@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ver.1.2</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&family=Noto+Sans+JP&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="particles-js"></div> <!--背景のアニメーション用-->
+    <div class="container">
+    	<div class="display-box">
+	        <p class="score-display">スコア　　：<span id="scoreDisplay">0</span></p>
+	        <p class="typed-count-display">入力文字数：<span id="typedCount">0</span></p>
+        </div>
+        <div id="gaugeDisplay" class='gauge-display'></div>
+        <h1>【中古車業界編】</h1>
+
+        <div class="sentence-container">
+            <div id="japanese-display" class="japanese-display"></div>
+            <div id="kana-display" class="kana-display"></div>
+        </div>
+
+		<div class="box-area">
+	        <p id="start-message" class="info"></p> <!--キーを押して、スタート-->
+	        <p class="info-esc">
+	        	ESCキー：最初から始める<br>
+	        	TABキー：次の文章へ
+	        </p>
+	        <div class="cat-image-area">
+	        	<img id="cat-image" src="img/cat_default.png" alt="猫の画像" class="cat-fixed">
+	        </div>
+        </div>
+    </div>
+
+    <!--【読み込みエリア】------------------------------------------->
+    <!-- jQuery -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <!-- 独自のJS読み込み（雪が降る背景のアニメーション） -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <!--JS-->
+    <script src="script.js"></script>
+    <!--【読み込みエリア】-------------------------------------------->
+
+</body>
+</html>
